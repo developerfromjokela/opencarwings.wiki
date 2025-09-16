@@ -1,5 +1,3 @@
-# Deploying the server under Docker
-
 ## Prerequisites
 To deploy the server with Docker, have docker-compose and docker installed.
 
