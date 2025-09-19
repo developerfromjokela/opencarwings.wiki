@@ -31,7 +31,7 @@ In addition to docker, you need port 55230 accessible for TCU communications. Fo
 
 4. Start the server by running `docker-compose up -d`
 
-5. Create admin account by running `docker exec -it carwings-flyborne-server-1 python manage.py createsuperuser`
+5. Create admin account by running `docker exec -it opencarwings-server-1 python manage.py createsuperuser`. (Check with `docker ps` if you get error about container not being found, container may have a different name.)
 
 6. Admin interface is available at `/admin`, confirm everything is operational
 
