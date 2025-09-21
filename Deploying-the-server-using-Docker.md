@@ -12,7 +12,7 @@ In addition to docker, you need port 55230 accessible for TCU communications. Fo
 1. Clone the repository by git or download ZIP from Github:
 `git clone https://github.com/developerfromjokela/opencarwings.git`
 
-2. Copy `.env.example` to `.env` in root and edit environment files:
+2. Copy `.example.env` to `.env` in root and edit environment files:
 - `TZ` -> Server Timezone (i.e. Europe/Helsinki)
 - `BACKEND_PORT` -> Listening port for HTTP traffic (i.e. 0.0.0.0:80)
 - `TCPSERVER_PORT` -> Listening port for TCU server port
