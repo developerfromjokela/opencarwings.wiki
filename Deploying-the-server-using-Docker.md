@@ -3,7 +3,7 @@ To deploy the server with Docker, have docker-compose and docker installed.
 
 ([Guide to install Docker on all platforms](https://docs.docker.com/engine/install/))  
 On Ubuntu:
-`sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+`sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin docker-compose`
 
 In addition to docker, you need port 55230 accessible for TCU communications. For navigation unit, HTTP port 80, since it is incapable of handling SSL. The web portal can have SSL using Nginx or Apache server.
 
