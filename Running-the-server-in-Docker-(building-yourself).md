@@ -1,5 +1,5 @@
 ## Prerequisites
-To deploy the server with Docker, have docker-compose and docker installed.
+To run the server with Docker, have docker-compose and docker installed.
 
 ([Guide to install Docker on all platforms](https://docs.docker.com/engine/install/))  
 On Ubuntu:
